@@ -1,0 +1,27 @@
+.button {
+  font-size: 20px;
+  padding: 16px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #e0e0e0;
+  color: #222222;
+}
+
+.operator {
+  background-color: #ff9500;
+  color: #ffffff;
+}
+
+.control {
+  background-color: #b0b0b0;
+}
+
+.equals {
+  background-color: #34a853;
+  color: #ffffff;
+}
+
+.wide {
+  grid-column: span 2;
+}
